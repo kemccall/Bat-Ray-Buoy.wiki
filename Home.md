@@ -13,7 +13,7 @@ Condition #3 can be determined with a turbidity sensor. Commercial turbidmeters 
 
 Goal
 
-Build and deploy a buoy in Encinal basin behind building D. The buoy will contain a sensor to measure the clarity (turbidity) of the water and network the data to a host computer. Tidal and turbidity data will be compared with shadow information and presented to the user on a mobile device. I think this would entail Arduino(s) and Galileo hardware and Rocket.
+Build and deploy a buoy in Encinal basin behind building D. The buoy will contain a sensor to measure the clarity (turbidity) of the water and network the data to a host computer. Tidal and turbidity data will be compared with shadow information and presented to the user on a mobile device. Tthis would entail using the Intel Arduino 101 and an Arduino GSM shield.
 
 This could provide an interesting service to Alameda and beyond, possibly garnering publicity for Wind River. Personally,  I have on several occasions brought my kids in the hopes of seeing bat rays, only to be thwarted by the conditions.
 
