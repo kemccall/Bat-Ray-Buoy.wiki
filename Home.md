@@ -1,15 +1,12 @@
 Welcome to the Bat-Ray-Buoy- wiki!!
 
-The small building near Wind River building D (1321 Atlantic Ave, Turner Construction) provides an ideal area for Bat ray viewing under certain conditions. This is due to it's overhanging walkway combined with the shallow slope of the seabed in that area.The best viewing requires the following three conditions:
+The small building near Wind River building D (1321 Atlantic Ave, Turner Construction) provides an ideal area for Bat ray viewing under certain conditions. This is due to it's overhanging walkway combined with the shallow slope of the seabed in that area.The best viewing requires the following two conditions:
 * The tide is within a certain range
-* The building is not casting a shadow over the viewing area
 * The water is fairly clear
 
 Condition #1 is readily obtainable from tide charts and empirical data. Tide chart data for a year in advance is available online (Alameda, CA  StationId: 9414750 here). Or, tides can be calculated on the Arduino.  My observations indicate tides of over +3 ft are good, although more observations may refine this.
 
-Condition #2 is easily calculated.
-
-Condition #3 can be determined with a turbidity sensor. Commercial turbidmeters are very expensive. We'll use a sensor from dishwashers for $5.
+Condition #2 can be determined with a turbidity sensor. Commercial turbidimeters are very expensive. We'll use a sensor from a household dishwasher for $5.
 
 Goal
 
