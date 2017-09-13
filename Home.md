@@ -33,3 +33,4 @@ Team
     Ken McCall
     Chandrasekhar Pachiappan
 
+![](Bat-Ray-Buoy/BRB enclosure.jpg)
