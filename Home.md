@@ -1,6 +1,6 @@
 Welcome to the Bat-Ray-Buoy- wiki!!
 
-The small building near Wind River building D (1321 Atlantic Ave, Turner Construction) provides an ideal area for Bat ray viewing under certain conditions. This is due to it's overhanging walkway combined with the shallow slope of the seabed in that area.The best viewing requires the following two conditions:
+The small concrete viewing platform near Wind River building D provides an ideal area for Bat ray viewing under certain conditions. This is due to it's overhanging walkway combined with the shallow slope of the seabed in that area.The best viewing requires the following two conditions:
 * The tide is within a certain range
 * The water is fairly clear
 
