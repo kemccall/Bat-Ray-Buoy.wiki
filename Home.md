@@ -1,6 +1,6 @@
 Welcome to the Bat-Ray-Buoy- wiki!!
 
-The small concrete viewing platform near [Wind River Building D](https://www.google.com/maps/@37.7811399,-122.2592186,16.04z) provides an ideal area for [bat ray](https://en.wikipedia.org/wiki/Bat_ray) viewing under certain conditions. This is due to it's overhanging walkway combined with the shallow slope of the seabed in that area.The best viewing requires the following two conditions:
+The small concrete viewing platform near [Wind River Building D on the Encinal Basin](https://www.google.com/maps/@37.7811399,-122.2592186,16.04z) provides an ideal area for [bat ray](https://en.wikipedia.org/wiki/Bat_ray) viewing under certain conditions. This is due to it's overhanging walkway combined with the shallow slope of the seabed in that area.The best viewing requires the following two conditions:
 * The tide is within a certain range
 * The water is fairly clear
 
