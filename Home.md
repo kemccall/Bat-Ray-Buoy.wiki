@@ -33,4 +33,4 @@ Team
     Ken McCall
     Chandrasekhar Pachiappan
 
-![](Bat-Ray-Buoy/BRB enclosure.jpg)
+![](https://github.com/kemccall/Bat-Ray-Buoy/blob/master/BRB%20enclosure.jpg)
