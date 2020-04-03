@@ -4,7 +4,7 @@ The small concrete viewing platform near [Wind River Building D on the Encinal B
 * The tide is within a certain range
 * The water is fairly clear
 
-Condition #1 is readily obtainable from tide charts and empirical data. Tide chart data for a year in advance is available online (Alameda, CA  StationId: 9414750 here). Or, tides can be calculated on the Arduino.  My observations indicate tides of over +3 ft are good, although more observations may refine this.
+Condition #1 is readily obtainable from tide charts and empirical data. Tide chart data for a year in advance is available online (Alameda, CA  StationId: 9414750 here https://www.usharbors.com/harbor/california/alameda-ca/tides/#monthly-tide-chart). Or, tides can be calculated on the Arduino.  My observations indicate tides of over +3 ft are good, although more observations may refine this.
 
 Condition #2 can be determined with a turbidity sensor. Commercial turbidimeters are very expensive. We'll use a sensor from a household dishwasher for $5.
 
